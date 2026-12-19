@@ -1,0 +1,42 @@
+[19:52:02] ERROR: Missing submissions directory.
+
+test_harness.sh -- Automated Test Harness for C++ Programs
+
+CSC322 Operating Systems -- Class Project
+Student: Zohaib Ahmad Tariq (FA23-BCT-054)
+
+What it does:
+  Takes a directory of student C++ programs, compiles each one with g++,
+  runs it against a set of predefined test inputs, captures stdout and
+  stderr separately, compares the actual output with the expected output
+  using diff, assigns a score, and writes a grading summary report
+  (plain text + CSV).
+
+Usage:
+  ./test_harness.sh [options] <submissions_dir> [tests_dir]
+
+Options:
+  -t SECONDS, --timeout SECONDS   Max run time per test (default: 2)
+  -c FILE,    --config FILE       Config file (default: ./harness.conf)
+  -o DIR,     --output DIR        Output directory (default: ./output)
+  -v,         --verbose           Show diff output for failed tests
+  -h,         --help              Show this help and exit
+
+Test layout (in tests_dir):
+  t1.in, t1.expected, t2.in, t2.expected, ...
+  Every .in file must have a matching .expected file.
+
+Exit codes:
+  0  all submissions passed every test
+  1  at least one submission failed a test / did not compile / timed out
+  2  usage error (bad arguments, missing directory, ...)
+
+Scoring:
+  Each test is worth MARKS_PER_TEST marks (default 2, set in the config
+  file). A test only earns marks when the program's stdout matches the
+  expected output exactly (diff finds no difference). A program that
+  does not compile scores 0 for every test.
+
+
+Usage: ./src/test_harness.sh [options] <submissions_dir> [tests_dir]
+Try './src/test_harness.sh --help' for the full description.

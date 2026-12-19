@@ -1,0 +1,13 @@
+submissions/no_compile.cpp: In function 'int main()':
+submissions/no_compile.cpp:11:5: error: expected ',' or ';' before 'long'
+   11 |     long long x = 0, sum = 0;
+      |     ^~~~
+submissions/no_compile.cpp:12:42: error: 'x' was not declared in this scope
+   12 |     for (int i = 0; i < t && std::cin >> x; ++i) {
+      |                                          ^
+submissions/no_compile.cpp:13:9: error: 'sum' was not declared in this scope
+   13 |         sum += x;
+      |         ^~~
+submissions/no_compile.cpp:15:18: error: 'sum' was not declared in this scope
+   15 |     std::cout << sum << '\n';
+      |                  ^~~

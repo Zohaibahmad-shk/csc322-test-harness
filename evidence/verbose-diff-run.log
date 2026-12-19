@@ -1,0 +1,44 @@
+[19:52:00] Loading config from src/harness.conf
+[19:52:00] Test harness started (timeout=2s, marks/test=2)
+[19:52:00] Submissions: /tmp/one-sub | Tests: tests
+[19:52:00] === wrong_output ===
+[19:52:00] Compiling /tmp/one-sub/wrong_output.cpp ...
+[19:52:01] Compile OK
+  t1   FAIL               4 ms  output mismatch (see t1.diff)
+    | --- tests/t1.expected	2026-12-18 19:50:19.462750693 +0000
+    | +++ /tmp/one-out/work/wrong_output/t1.stdout	2026-12-18 19:52:01.959965778 +0000
+    | @@ -1 +1 @@
+    | -60
+    | +30
+  t2   FAIL               5 ms  output mismatch (see t2.diff)
+    | --- tests/t2.expected	2026-12-18 19:50:19.462750693 +0000
+    | +++ /tmp/one-out/work/wrong_output/t2.stdout	2026-12-18 19:52:02.030703385 +0000
+    | @@ -1 +1 @@
+    | -15
+    | +10
+  t3   FAIL               6 ms  output mismatch (see t3.diff)
+    | --- tests/t3.expected	2026-12-18 19:50:19.462750693 +0000
+    | +++ /tmp/one-out/work/wrong_output/t3.stdout	2026-12-18 19:52:02.052965781 +0000
+    | @@ -1 +1 @@
+    | --7
+    | +0
+  t4   PASS               5 ms  
+  t5   FAIL               4 ms  output mismatch (see t5.diff)
+    | --- tests/t5.expected	2026-12-18 19:50:19.520961802 +0000
+    | +++ /tmp/one-out/work/wrong_output/t5.stdout	2026-12-18 19:52:02.147965785 +0000
+    | @@ -1 +1 @@
+    | -500500
+    | +499500
+  t6   FAIL               4 ms  output mismatch (see t6.diff)
+    | --- tests/t6.expected	2026-12-18 19:50:19.520961802 +0000
+    | +++ /tmp/one-out/work/wrong_output/t6.stdout	2026-12-18 19:52:02.166965786 +0000
+    | @@ -1 +1 @@
+    | -10000000
+    | +6000000
+wrong_output | FAIL | 1/6 tests | 2/12 marks
+------------------------------------------------------------
+Programs graded: 1
+Fully passed:    0
+Report: /tmp/one-out/report.txt
+CSV:    /tmp/one-out/grades.csv
+[19:52:02] Done. 0/1 programs passed all tests.

@@ -1,0 +1,18 @@
+Automated Test Harness -- Grading Summary Report
+Generated: 2026-12-18 19:51:32
+Submissions: submissions
+Tests:       tests
+Timeout:     2s per test | Marks per test: 2
+Compiler:    g++ -std=c++17 -O2 -Wall
+------------------------------------------------------------
+correct      | PASS | 6/6 tests | 12/12 marks
+crash        | FAIL | 0/6 tests | 0/12 marks
+no_compile   | COMPILE_ERROR | 0/6 tests | 0/12 marks
+timeout      | FAIL | 0/6 tests | 0/12 marks
+whitespace   | FAIL | 0/6 tests | 0/12 marks
+wrong_output | FAIL | 1/6 tests | 2/12 marks
+------------------------------------------------------------
+Programs graded: 6
+Fully passed:    1
+Report: output/report.txt
+CSV:    output/grades.csv

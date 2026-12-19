@@ -1,0 +1,7 @@
+program,status,tests_passed,tests_total,score,max_score
+correct,PASS,6,6,12,12
+crash,FAIL,0,6,0,12
+no_compile,COMPILE_ERROR,0,6,0,12
+timeout,FAIL,0,6,0,12
+whitespace,FAIL,0,6,0,12
+wrong_output,FAIL,1,6,2,12

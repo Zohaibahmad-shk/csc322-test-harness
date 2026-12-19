@@ -1,0 +1,63 @@
+[19:51:31] Loading config from src/harness.conf
+[19:51:32] Test harness started (timeout=2s, marks/test=2)
+[19:51:32] Submissions: submissions | Tests: tests
+[19:51:32] === correct ===
+[19:51:32] Compiling submissions/correct.cpp ...
+[19:51:33] Compile OK
+  t1   PASS               7 ms  
+  t2   PASS              10 ms  
+  t3   PASS              13 ms  
+  t4   PASS              70 ms  
+  t5   PASS              18 ms  
+  t6   PASS              80 ms  
+correct      | PASS | 6/6 tests | 12/12 marks
+[19:51:34] === crash ===
+[19:51:34] Compiling submissions/crash.cpp ...
+[19:51:36] Compile OK
+  t1   RUNTIME_ERROR     18 ms  exit code 139
+  t2   RUNTIME_ERROR      5 ms  exit code 139
+  t3   RUNTIME_ERROR      5 ms  exit code 139
+  t4   RUNTIME_ERROR     16 ms  exit code 139
+  t5   RUNTIME_ERROR      8 ms  exit code 139
+  t6   RUNTIME_ERROR      5 ms  exit code 139
+crash        | FAIL | 0/6 tests | 0/12 marks
+[19:51:36] === no_compile ===
+[19:51:36] Compiling submissions/no_compile.cpp ...
+[19:51:38] ERROR: Compile FAILED for no_compile (see output/work/no_compile/compile.log)
+no_compile   | COMPILE_ERROR | 0/6 tests | 0/12 marks
+[19:51:38] === timeout ===
+[19:51:38] Compiling submissions/timeout.cpp ...
+[19:51:38] Compile OK
+  t1   TIMEOUT         2005 ms  exceeded 2s limit
+  t2   TIMEOUT         2010 ms  exceeded 2s limit
+  t3   TIMEOUT         2023 ms  exceeded 2s limit
+  t4   TIMEOUT         2078 ms  exceeded 2s limit
+  t5   TIMEOUT         2005 ms  exceeded 2s limit
+  t6   TIMEOUT         2006 ms  exceeded 2s limit
+timeout      | FAIL | 0/6 tests | 0/12 marks
+[19:51:51] === whitespace ===
+[19:51:51] Compiling submissions/whitespace.cpp ...
+[19:51:52] Compile OK
+  t1   WHITESPACE_DIFF    6 ms  differs only in whitespace
+  t2   WHITESPACE_DIFF    4 ms  differs only in whitespace
+  t3   WHITESPACE_DIFF    5 ms  differs only in whitespace
+  t4   WHITESPACE_DIFF    6 ms  differs only in whitespace
+  t5   WHITESPACE_DIFF    5 ms  differs only in whitespace
+  t6   WHITESPACE_DIFF   51 ms  differs only in whitespace
+whitespace   | FAIL | 0/6 tests | 0/12 marks
+[19:51:52] === wrong_output ===
+[19:51:52] Compiling submissions/wrong_output.cpp ...
+[19:51:53] Compile OK
+  t1   FAIL               6 ms  output mismatch (see t1.diff)
+  t2   FAIL               8 ms  output mismatch (see t2.diff)
+  t3   FAIL              51 ms  output mismatch (see t3.diff)
+  t4   PASS               5 ms  
+  t5   FAIL              67 ms  output mismatch (see t5.diff)
+  t6   FAIL               5 ms  output mismatch (see t6.diff)
+wrong_output | FAIL | 1/6 tests | 2/12 marks
+------------------------------------------------------------
+Programs graded: 6
+Fully passed:    1
+Report: output/report.txt
+CSV:    output/grades.csv
+[19:51:54] Done. 1/6 programs passed all tests.
