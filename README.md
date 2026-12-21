@@ -10,7 +10,7 @@ Date: December 2026
 
 ## What you need
 
-- Ubuntu 24.04 LTS — tested with Bash 5.2 and g++ 13.3.0. On a Windows
+- Ubuntu 26.04.1 LTS (WSL on Windows 11). On a Windows
   machine, run it inside WSL Ubuntu (it is a Bash script, so it does not
   run in cmd or PowerShell).
 - `g++` (C++ compiler) — install it once in WSL Ubuntu with:
